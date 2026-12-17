@@ -69,6 +69,10 @@ This MCP server operates on the host machine and writes output to that machine's
 
 Parametric values are numbers or formulas prefixed by `=`: `"=bolt_circle_diameter/2"`. Formulas are parsed safely: arithmetic, `pi`, `sin`, `cos`, `radians`, `sqrt`, etc.; arbitrary Python code is prohibited.
 
+## Assistant resources
+
+- [Haltech tuning research workflow](skills/haltech-tuning/SKILL.md) and [26-guide reference index](skills/haltech-tuning/references/haltech.md) for GM TBI, D8 and 7427 analysis.
+
 ## Repository layout
 
 ```text
